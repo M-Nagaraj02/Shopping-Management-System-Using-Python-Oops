@@ -69,8 +69,7 @@ Shopping-Management-System/
 ├── product.py
 ├── customer.py
 ├── cart.py
-├── order.py
-└── README.md
+└── order.py
 ```
 
 ## 🧩 OOP Concepts Used
